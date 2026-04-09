@@ -3,7 +3,7 @@
 
 import { useState, useEffect, useCallback } from 'react'
 
-const API_URL = 'http://localhost:8000/api'
+const API_URL = 'https://sterling-pactional-maribeth.ngrok-free.dev/api'
 
 const now = () => new Date().toISOString()
 
